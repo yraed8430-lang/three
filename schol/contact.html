@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qurio Contact</title>
+  <link rel="stylesheet" href="./stayle.css/contact.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+   <nav>
+    <ul>
+      <li class="logo">
+        <p>Qurio</p>
+      </li>
+      <li><a href="./one.html">Dashboard</a></li>
+      <li><a href="./whatquro.html">What Qurio</a></li>
+      <li><a href="./corses.html">Qurio Courses</a></li>
+      <li><a href="./sub.html">Subscriptions</a></li>
+      <li><a href="./contact.html">Qurio Contact</a></li>
+    </ul>
+    <div>
+      <img src="./image/Ministry_of_Education_(Egypt)_logo_(wikiar).png" alt="">
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>اتصل بنا</h1>
+    <p>لو عندك أي سؤال أو اقتراح، ابعتلنا هنا وسنرد عليك في أقرب وقت ممكن.</p>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <form id="contactForm">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">الرسالة:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+    <div id="confirmation" class="hidden">تم إرسال رسالتك بنجاح! ✅</div>
+  </section>
+
+  <script src="./main.js/contact.js"></script>
+</body>
+</html>

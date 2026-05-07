@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Navbar */
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+        font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    min-height: 100vh;
+}
+/* start nav */
+nav{
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    margin-left: 0;
+}
+
+nav ul li{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 12px 10px;
+}
+
+nav ul li a:hover{
+    color: rgb(15, 192, 232);
+    transform: scale(1.2);
+}
+
+nav ul .logo p{
+    font-size: 40px;
+    color: rgb(0, 217, 255);
+}
+
+nav div img{
+    width: 100px;
+    margin-left: 50px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 50px;
+    color: #00f0ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+/* Courses */
+.courses {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.course-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+.course-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #00f0ff;
+}
+
+.course-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+.subscribe-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #00f0ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #000;
+    transition: background 0.3s ease;
+}
+
+.subscribe-btn:hover {
+    background: #00d0dd;
+}
+
+.tier {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.tier.free {
+    background: #16a34a;
+}
+
+.tier.plus {
+    background: #2563eb;
+}
+
+.tier.pro {
+    background: #dc2626;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.modal-content button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #00f0ff;
+    color: #000;
+    font-size: 16px;
+}
+
+/* My Subscriptions */
+.my-subscriptions {
+    padding: 30px 20px;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.my-subscriptions h2 {
+    font-size: 28px;
+    color: #00f0ff;
+    margin-bottom: 15px;
+}
+
+#subscription-list {
+    list-style: none;
+}
+
+#subscription-list li {
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+}

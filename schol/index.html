@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qurio</title>
+  <link rel="stylesheet" href="./stayle.css/one.css">
+  <link rel="stylesheet" href="./fontawesome-free-7.0.0-web/css/all.min.css">
+</head>
+<body>
+<nav>
+  <ul>
+    <li class="logo">
+      <p data-key="logo">Qurio</p>
+    </li>
+    <li><a href="./one.html" data-key="navDashboard">Dashboard</a></li>
+    <li><a href="./whatquro.html" data-key="navWhat">What Quro</a></li>
+    <li><a href="./corses.html" data-key="navCourses">Courses Qurio</a></li>
+    <li><a href="./sub.html" data-key="navSub">Subscriptions</a></li>
+    <li><a href="./contact.html" data-key="navContact">Contact </a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:10px">
+    <img src="./image/Ministry_of_Education_(Egypt)_logo_(wikiar).png" alt="">
+  </div>
+</nav>
+
+<header>
+  <section>
+    <div class="left">
+      <div class="beba">
+        <b data-key="heroText">تعلم البرمجة بسهولة مع</b>
+        <p data-key="heroBrand">Qurio</p>
+      </div>
+    </div>
+
+    <div class="dashboard-cards">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-title">
+          <span>👥</span>
+          <h3 data-key="usersOverview">نظرة على المستخدمين</h3>
+        </div>
+        <div class="card-row">
+          <span data-key="usersCount">عدد المستخدمين</span>
+          <strong>832,000</strong>
+        </div>
+        <div class="card-row">
+          <span data-key="activeToday">نشط اليوم</span>
+          <strong class="green">50,000</strong>
+        </div>
+        <div class="card-row">
+          <span data-key="lastWeek">عن الأسبوع الماضي</span>
+          <strong class="green">+60%</strong>
+        </div>
+        <button class="card-btn" data-key="viewDetails">عرض التفاصيل</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-title">
+          <span>📚</span>
+          <h3 data-key="coursesStats">إحصائيات الكورسات</h3>
+        </div>
+        <div class="card-row">
+          <span data-key="totalCourses">إجمالي الكورسات</span>
+          <strong>20</strong>
+        </div>
+        <div class="card-row">
+          <span data-key="newThisMonth">الجديد هذا الشهر</span>
+          <strong class="blue">15</strong>
+        </div>
+        <div class="card-row">
+          <span data-key="topCourse">أعلى كورس تقييماً</span>
+          <strong>Japanese N5 ⭐</strong>
+        </div>
+        <button class="card-btn" data-key="manageCourses">إدارة الكورسات</button>
+      </div>
+    </div>
+  </section>
+</header>
+
+<div class="container">
+  <h1 data-key="dashboardTitle">لوحة تحكم منصة كوريو</h1>
+
+  <div class="cards">
+    <div class="card">
+      <h3 data-key="totalUsers">إجمالي المستخدمين</h3>
+      <div class="value">832,000</div>
+    </div>
+    <div class="card">
+      <h3 data-key="dailyActivity">النشاط اليومي</h3>
+      <div class="value green">145,000</div>
+    </div>
+    <div class="card">
+      <h3 data-key="totalCoursesCard">إجمالي الكورسات</h3>
+      <div class="value blue">86</div>
+    </div>
+  </div>
+
+  <div class="chart-card">
+    <h3 data-key="weeklyActivity">نشاط المستخدمين خلال الأسبوع</h3>
+    <div class="chart">
+      <div class="bar" style="height:60%"><span data-key="sat">السبت</span></div>
+      <div class="bar" style="height:75%"><span data-key="sun">الأحد</span></div>
+      <div class="bar" style="height:70%"><span data-key="mon">الاثنين</span></div>
+      <div class="bar" style="height:90%"><span data-key="tue">الثلاثاء</span></div>
+      <div class="bar" style="height:85%"><span data-key="wed">الأربعاء</span></div>
+      <div class="bar" style="height:65%"><span data-key="thu">الخميس</span></div>
+      <div class="bar" style="height:50%"><span data-key="fri">الجمعة</span></div>
+    </div>
+  </div>
+
+  <div class="chart-card">
+    <h3 data-key="topDifficulty">أعلى الفصول صعوبة</h3>
+    <div class="difficulty">
+      <div>
+        <div class="level"><span data-key="chapter20">الفصل 20</span><strong class="red" data-key="veryHard">صعب جدًا</strong></div>
+        <div class="level"><span data-key="chapter19">الفصل 19</span><strong data-key="hard">صعب</strong></div>
+        <div class="level"><span data-key="chapter18">الفصل 18</span><strong data-key="mediumPlus">متوسط+</strong></div>
+      </div>
+      <div>
+        <div class="level"><span data-key="successRate">نسبة النجاح</span><strong>42%</strong></div>
+        <div class="level"><span data-key="retryAttempts">محاولات الإعادة</span><strong data-key="high">مرتفعة</strong></div>
+        <div class="level"><span data-key="avgCompletion">متوسط الإنهاء</span><strong>6 أيام</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chart-card">
+    <h3 data-key="completionRate">معدل إكمال الفصول</h3>
+    <div class="value blue">68%</div>
+    <p data-key="increaseWeekly">↑ زيادة 5% عن الأسبوع الماضي</p>
+  </div>
+
+  <div class="chart-card">
+    <h3 data-key="topCourses">أكثر الكورسات مشاهدة</h3>
+    <div class="level"><span data-key="japaneseN5">Japanese N5</span><strong>120K مشاهدة</strong></div>
+    <div class="level"><span data-key="aiBasics">AI Basics</span><strong>95K مشاهدة</strong></div>
+    <div class="level"><span data-key="programmingLogic">Programming Logic</span><strong>88K مشاهدة</strong></div>
+  </div>
+
+  <div class="chart-card">
+    <h3 data-key="systemAlerts">تنبيهات النظام</h3>
+    <div class="level"><span>⚠️ <span data-key="serverLoad">ضغط على السيرفر</span></span><strong class="red" data-key="high">عالي</strong></div>
+    <div class="level"><span>🔄 <span data-key="chapterUpdate">فصل يحتاج تحديث</span></span><strong data-key="level18">Level 18</strong></div>
+  </div>
+</div>
+
+</body>
+</html>

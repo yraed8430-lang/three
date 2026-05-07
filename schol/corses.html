@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qurio Courses</title>
+  <link rel="stylesheet" href="./stayle.css/corses.css">
+</head>
+<body>
+<nav>
+  <ul>
+    <li class="logo"><p>Qurio</p></li>
+    <li><a href="./one.html">Dashboard</a></li>
+    <li><a href="./whatquro.html">What Quro</a></li>
+    <li><a href="./corses.html">Courses Qurio</a></li>
+    <li><a href="./sub.html">Subscriptions</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+  <div><img src="./image/Ministry_of_Education_(Egypt)_logo_(wikiar).png" alt=""></div>
+</nav>
+
+<header>
+  <h1>🌌 Explore Our Space Courses</h1>
+  <p>Learn programming, AI, and advanced programming languages with interactive courses.</p>
+</header>
+
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search courses...">
+</div>
+
+<div class="tabs">
+  <button class="tab-btn active" data-tab="all">All</button>
+  <button class="tab-btn" data-tab="programming">Programming</button>
+  <button class="tab-btn" data-tab="ai">AI</button>
+  <button class="tab-btn" data-tab="planguages">Programming Languages</button>
+</div>
+
+<div class="courses-container">
+  <!-- Programming -->
+  <div class="course-card programming" data-category="programming">
+    <h3>HTML</h3>
+    <p>Level: Beginner</p>
+    <button class="info-btn" data-course="html">Details</button>
+  </div>
+
+  <div class="course-card programming" data-category="programming">
+    <h3>CSS</h3>
+    <p>Level: Beginner</p>
+    <button class="info-btn" data-course="css">Details</button>
+  </div>
+
+  <div class="course-card programming" data-category="programming">
+    <h3>JavaScript</h3>
+    <p>Level: Intermediate</p>
+    <button class="info-btn" data-course="javascript">Details</button>
+  </div>
+
+  <div class="course-card programming" data-category="programming">
+    <h3>Python</h3>
+    <p>Level: Beginner</p>
+    <button class="info-btn" data-course="python">Details</button>
+  </div>
+
+  <!-- AI -->
+  <div class="course-card ai" data-category="ai">
+    <h3>TensorFlow</h3>
+    <p>Level: Intermediate</p>
+    <button class="info-btn" data-course="tensorflow">Details</button>
+  </div>
+
+  <div class="course-card ai" data-category="ai">
+    <h3>PyTorch</h3>
+    <p>Level: Intermediate</p>
+    <button class="info-btn" data-course="pytorch">Details</button>
+  </div>
+
+  <!-- Programming Languages -->
+  <div class="course-card planguages" data-category="planguages">
+    <h3>C</h3>
+    <p>Level: Beginner</p>
+    <button class="info-btn" data-course="c">Details</button>
+  </div>
+
+  <div class="course-card planguages" data-category="planguages">
+    <h3>C++</h3>
+    <p>Level: Intermediate</p>
+    <button class="info-btn" data-course="cpp">Details</button>
+  </div>
+
+  <div class="course-card planguages" data-category="planguages">
+    <h3>Java</h3>
+    <p>Level: Intermediate</p>
+    <button class="info-btn" data-course="java">Details</button>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-info"></p>
+    <pre id="modal-code"></pre>
+    <a href="#" target="_blank" id="modal-link">Go to course</a>
+  </div>
+</div>
+
+<script src="./main.js/corses.js"></script>
+</body>
+</html>

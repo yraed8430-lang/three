@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qurio Subscriptions</title>
+  <link rel="stylesheet" href="./stayle.css/sub.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+   <nav>
+    <ul>
+      <li class="logo">
+        <p>Qurio</p>
+      </li>
+      <li><a href="./one.html">Dashboard</a></li>
+      <li><a href="./whatquro.html">What Qurio</a></li>
+      <li><a href="./corses.html">Qurio Courses</a></li>
+      <li><a href="./sub.html">Subscriptions</a></li>
+      <li><a href="./contact.html">Qurio Contact</a></li>
+    </ul>
+    <div>
+      <img src="./image/Ministry_of_Education_(Egypt)_logo_(wikiar).png" alt="">
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>اشتراكات كوريو</h1>
+    <p>اختر الاشتراك المناسب لك: Free / Plus / Pro وتابع تقدمك التعليمي!</p>
+  </header>
+
+  <!-- Courses Section -->
+  <section class="courses">
+    <!-- Free Courses -->
+    <div class="course-card" data-title="HTML & CSS" data-tier="Free" data-price="0">
+      <div class="tier free">Free</div>
+      <h3>HTML & CSS</h3>
+      <p>تعلم أساسيات تصميم صفحات الويب.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+
+    <div class="course-card" data-title="JavaScript Basic" data-tier="Free" data-price="0">
+      <div class="tier free">Free</div>
+      <h3>JavaScript Basic</h3>
+      <p>مقدمة للبرمجة التفاعلية.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+
+    <!-- Plus Courses -->
+    <div class="course-card" data-title="JavaScript Advanced" data-tier="Plus" data-price="50">
+      <div class="tier plus">Plus</div>
+      <h3>JavaScript Advanced</h3>
+      <p>تعلم المفاهيم المتقدمة في JS.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+
+    <div class="course-card" data-title="PHP & MySQL" data-tier="Plus" data-price="50">
+      <div class="tier plus">Plus</div>
+      <h3>PHP & MySQL</h3>
+      <p>برمجة Back-end وربط قواعد البيانات.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+
+    <!-- Pro Courses -->
+    <div class="course-card" data-title="React" data-tier="Pro" data-price="100">
+      <div class="tier pro">Pro</div>
+      <h3>React</h3>
+      <p>بناء واجهات تفاعلية حديثة.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+
+    <div class="course-card" data-title="AI Basics" data-tier="Pro" data-price="100">
+      <div class="tier pro">Pro</div>
+      <h3>AI Basics</h3>
+      <p>مقدمة للذكاء الصناعي وتطبيقاته.</p>
+      <button class="subscribe-btn">Subscribe</button>
+    </div>
+  </section>
+
+  <!-- Modal Payment -->
+  <div id="payment-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p>السعر الأصلي: $<span id="original-price"></span></p>
+      <p>خصم: <span id="discount">10%</span></p>
+      <p>السعر النهائي: $<span id="final-price"></span></p>
+      <button id="pay-btn">Pay & Subscribe</button>
+    </div>
+  </div>
+
+  <!-- My Subscriptions -->
+  <section class="my-subscriptions">
+    <h2>My Subscriptions (<span id="subscription-count">0</span>)</h2>
+    <ul id="subscription-list"></ul>
+  </section>
+
+  <script src="./main.js/sub.js"></script>
+</body>
+</html>
